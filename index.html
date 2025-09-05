@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B2B Automation Research Hub</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-robot"></i>
+                <span>B2B Automation Hub</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#overview" class="nav-link">Overview</a></li>
+                <li><a href="#use-cases" class="nav-link">Use Cases</a></li>
+                <li><a href="#research" class="nav-link">Research</a></li>
+                <li><a href="#planning" class="nav-link">Planning</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-background">
+            <div class="floating-elements">
+                <div class="float-item" style="--delay: 0s">💼</div>
+                <div class="float-item" style="--delay: 1s">🤖</div>
+                <div class="float-item" style="--delay: 2s">⚙️</div>
+                <div class="float-item" style="--delay: 0.5s">📊</div>
+                <div class="float-item" style="--delay: 1.5s">🔄</div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">B2B Automation</span>
+                <span class="title-line gradient-text">Research Project</span>
+            </h1>
+            <p class="hero-subtitle">Identifying powerful real-world B2B operational use cases for automation</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">9</div>
+                    <div class="stat-label">Required Sections</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">5+</div>
+                    <div class="stat-label">Department Areas</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Research Focus</div>
+                </div>
+            </div>
+            <button class="cta-button" onclick="scrollToSection('overview')">
+                <i class="fas fa-arrow-down"></i>
+                Explore Research
+            </button>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section id="overview" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Project Overview</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="overview-grid">
+                    <div class="overview-card">
+                        <div class="card-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h3>Research Focus</h3>
+                        <p>Identifying powerful real-world B2B operational use cases that can be significantly improved through automation</p>
+                    </div>
+                    <div class="overview-card">
+                        <div class="card-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <h3>Documentation</h3>
+                        <p>Research, design, and document how automation would work for multi-step, recurring, high-impact processes</p>
+                    </div>
+                    <div class="overview-card">
+                        <div class="card-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h3>No Building</h3>
+                        <p>This is a pure research and documentation project - we analyze and design, but don't implement</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="departments-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Target Departments</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="departments-grid">
+                    <div class="dept-card" data-dept="finance">
+                        <div class="dept-icon">💰</div>
+                        <h3>Finance & Accounting</h3>
+                        <ul>
+                            <li>Invoice processing</li>
+                            <li>Payment follow-ups</li>
+                            <li>Expense approvals</li>
+                        </ul>
+                    </div>
+                    <div class="dept-card" data-dept="sales">
+                        <div class="dept-icon">📈</div>
+                        <h3>Sales & Account Management</h3>
+                        <ul>
+                            <li>Lead tracking</li>
+                            <li>Follow-ups</li>
+                            <li>Contract renewals</li>
+                        </ul>
+                    </div>
+                    <div class="dept-card" data-dept="marketing">
+                        <div class="dept-icon">🎯</div>
+                        <h3>Marketing (B2B)</h3>
+                        <ul>
+                            <li>Campaign management</li>
+                            <li>Lead handling</li>
+                            <li>Performance reporting</li>
+                        </ul>
+                    </div>
+                    <div class="dept-card" data-dept="support">
+                        <div class="dept-icon">🎧</div>
+                        <h3>Customer Support</h3>
+                        <ul>
+                            <li>Ticket routing</li>
+                            <li>Response times</li>
+                            <li>Customer success</li>
+                        </ul>
+                    </div>
+                    <div class="dept-card" data-dept="procurement">
+                        <div class="dept-icon">📦</div>
+                        <h3>Procurement & IT</h3>
+                        <ul>
+                            <li>Supplier onboarding</li>
+                            <li>Approval workflows</li>
+                            <li>Asset management</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="use-cases" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Top Use Case Candidates</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="use-cases-grid">
+                    <div class="use-case-card">
+                        <div class="use-case-score">25/25</div>
+                        <h3>Lead Qualification & Routing</h3>
+                        <p>Automatically qualify and route inbound leads to appropriate sales representatives</p>
+                        <div class="use-case-metrics">
+                            <span class="metric">Multi-step: 5/5</span>
+                            <span class="metric">Recurring: 5/5</span>
+                            <span class="metric">Impact: 5/5</span>
+                        </div>
+                    </div>
+                    <div class="use-case-card">
+                        <div class="use-case-score">24/25</div>
+                        <h3>Invoice Processing Automation</h3>
+                        <p>End-to-end invoice processing from receipt to payment with automated approvals</p>
+                        <div class="use-case-metrics">
+                            <span class="metric">Multi-step: 5/5</span>
+                            <span class="metric">Recurring: 5/5</span>
+                            <span class="metric">Impact: 5/5</span>
+                        </div>
+                    </div>
+                    <div class="use-case-card">
+                        <div class="use-case-score">24/25</div>
+                        <h3>Customer Health Monitoring</h3>
+                        <p>Monitor customer engagement and proactively address at-risk accounts</p>
+                        <div class="use-case-metrics">
+                            <span class="metric">Multi-step: 5/5</span>
+                            <span class="metric">Recurring: 5/5</span>
+                            <span class="metric">Impact: 5/5</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="requirements-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">9 Required Sections</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="requirements-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker">1</div>
+                        <div class="timeline-content">
+                            <h3>Title & One-Line Summary</h3>
+                            <p>Clear problem statement describing the operational challenge</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker">2</div>
+                        <div class="timeline-content">
+                            <h3>Problem & Evidence</h3>
+                            <p>Detailed pain point description with credible proof</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker">3</div>
+                        <div class="timeline-content">
+                            <h3>Stakeholders</h3>
+                            <p>Primary and secondary stakeholders mapping</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker">4</div>
+                        <div class="timeline-content">
+                            <h3>KPIs & Impact</h3>
+                            <p>Measurable improvements and ROI calculation</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker">5</div>
+                        <div class="timeline-content">
+                            <h3>Multi-Step Use Case</h3>
+                            <p>Current vs automated workflow comparison</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker">6</div>
+                        <div class="timeline-content">
+                            <h3>Development Approach</h3>
+                            <p>Technical architecture and implementation plan</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker">7</div>
+                        <div class="timeline-content">
+                            <h3>Failure Modes</h3>
+                            <p>Risk analysis and recovery strategies</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker">8</div>
+                        <div class="timeline-content">
+                            <h3>Security & Privacy</h3>
+                            <p>Data protection and compliance considerations</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker">9</div>
+                        <div class="timeline-content">
+                            <h3>Rollout Plan</h3>
+                            <p>Phased implementation strategy</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="research" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Research Guidelines</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="research-cards">
+                    <div class="research-card">
+                        <div class="research-icon">📊</div>
+                        <h3>Evidence Requirements</h3>
+                        <ul>
+                            <li>Statistical data showing problem scope</li>
+                            <li>Industry research reports</li>
+                            <li>Case studies from real companies</li>
+                            <li>Professional interviews</li>
+                        </ul>
+                    </div>
+                    <div class="research-card">
+                        <div class="research-icon">🔍</div>
+                        <h3>Quality Standards</h3>
+                        <ul>
+                            <li>No single-step processes</li>
+                            <li>Credible, verifiable sources</li>
+                            <li>Technical feasibility</li>
+                            <li>Measurable business impact</li>
+                        </ul>
+                    </div>
+                    <div class="research-card">
+                        <div class="research-icon">📚</div>
+                        <h3>Research Sources</h3>
+                        <ul>
+                            <li>Industry reports (McKinsey, Deloitte)</li>
+                            <li>Automation vendor case studies</li>
+                            <li>Professional forums</li>
+                            <li>Academic research papers</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="scoring-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Scoring Criteria</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="scoring-chart">
+                    <div class="score-item">
+                        <div class="score-bar" data-percentage="30">
+                            <div class="score-fill"></div>
+                        </div>
+                        <div class="score-label">Real-world relevance & evidence</div>
+                        <div class="score-percentage">30%</div>
+                    </div>
+                    <div class="score-item">
+                        <div class="score-bar" data-percentage="25">
+                            <div class="score-fill"></div>
+                        </div>
+                        <div class="score-label">Multi-step workflow definition</div>
+                        <div class="score-percentage">25%</div>
+                    </div>
+                    <div class="score-item">
+                        <div class="score-bar" data-percentage="20">
+                            <div class="score-fill"></div>
+                        </div>
+                        <div class="score-label">Clear KPIs & measurable impact</div>
+                        <div class="score-percentage">20%</div>
+                    </div>
+                    <div class="score-item">
+                        <div class="score-bar" data-percentage="15">
+                            <div class="score-fill"></div>
+                        </div>
+                        <div class="score-label">Executable development approach</div>
+                        <div class="score-percentage">15%</div>
+                    </div>
+                    <div class="score-item">
+                        <div class="score-bar" data-percentage="10">
+                            <div class="score-fill"></div>
+                        </div>
+                        <div class="score-label">Failure modes & security</div>
+                        <div class="score-percentage">10%</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>B2B Automation Research</h3>
+                    <p>Documenting powerful automation opportunities for business operations</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Project Files</h3>
+                    <ul>
+                        <li><a href="automation-use-case.md">Main Deliverable</a></li>
+                        <li><a href="README.md">Project Overview</a></li>
+                        <li><a href="planning/project-plan.md">Project Plan</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="research/research-notes.md">Research Notes</a></li>
+                        <li><a href="planning/use-case-ideas.md">Use Case Ideas</a></li>
+                        <li><a href="WARP.md">WARP Guidelines</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 B2B Automation Research Project. Research and documentation focused.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
